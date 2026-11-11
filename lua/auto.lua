@@ -20,7 +20,7 @@ vim.api.nvim_create_autocmd("BufReadPost", {
     if vim.o.diff then -- So it doesn't happen on diff mode
       return
     end
-    
+
     local last_pos = vim.api.nvim_buf_get_mark(0, '"') -- {line, col}
     local last_line = vim.api.nvim_buf_line_count(0)
     local row = last_pos[1]

@@ -41,6 +41,7 @@ map("n", "<C-u>", "<C-u>zz", { desc = "Half page up (centered)" })
 -- Buffers
 map("n", "<leader>bn", ":bnext<CR>", { desc = "Next buffer" })
 map("n", "<leader>bp", ":bprevious<CR>", { desc = "Previous buffer" })
+map("n", "<leader>bd", ":bd<CR>", { desc = "Delete Buffer" })
 
 -- Shift lines around (really cool :D)
 map("n", "<A-j>", ":m .+1<CR>==", { desc = "Move line down" })
@@ -80,5 +81,7 @@ end, {desc = "[Goto] definition"})
 
 -- Restart
 map("n", "<leader>rr", ":restart<cr>", { desc = "Restart"})
+
+-- Run Lua
 map("n", "<leader>rl", ":luafile %<cr>", { desc = "Run current lua file"})
 map("n", "<leader>rL", ":luafile %<cr>", { desc = "Run current lua in a split"})

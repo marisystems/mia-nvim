@@ -14,6 +14,7 @@ vim.pack.add({
     'https://github.com/brianhuster/live-preview.nvim',
     'https://github.com/goropikari/lua-repl.nvim',
     'https://github.com/NStefan002/screenkey.nvim',
+    'https://github.com/romgrk/barbar.nvim',
 })
 
 -- Live preview
@@ -27,7 +28,7 @@ require("cord").setup({
 })
 
 -- Which-key
-require("which-key").setup({
+    require("which-key").setup({
   delay = 1000,
 })
 
