@@ -13,8 +13,10 @@ map("n", "k", function()
 	return vim.v.count == 0 and "gk" or "k"
 end, { expr = true, silent = true, desc = "Up (wrap-aware)" })
 
-map("n", "<leader>c", ":nohlsearch<CR>", { desc = "Clear search highlights" })
+-- Better window resizing
+map("n", "<C-w>>", ":")
 
+-- File browser
 map("n", "<leader>e", ":lua MiniFiles.open()<cr>", { desc = "Open file picker"})
 
 -- Easier saving
@@ -82,6 +84,13 @@ end, {desc = "[Goto] definition"})
 -- Restart
 map("n", "<leader>rr", ":restart<cr>", { desc = "Restart"})
 
--- Run Lua
+-- Run stuff
 map("n", "<leader>rl", ":luafile %<cr>", { desc = "Run current lua file"})
 map("n", "<leader>rL", ":luafile %<cr>", { desc = "Run current lua in a split"})
+map("n", "<leader>rh", ":LivePreview pick<cr>", {desc = "Run the Live Preview plugin"})
+
+-- Color picker
+
+map("n", "<leader>pc", function()
+  require("oklch-color-picker").pick_under_cursor()
+end, { desc = "Color pick under cursor" })

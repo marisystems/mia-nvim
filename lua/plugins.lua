@@ -9,12 +9,15 @@ vim.pack.add({
     'https://github.com/nvim-treesitter/nvim-treesitter',
     'https://github.com/ibhagwan/fzf-lua',
     'https://github.com/folke/which-key.nvim',
-    'https://github.com/rebelot/kanagawa.nvim',
+    'https://github.com/rebelot/kanagawa.nvim', -- Theme
+    'https://github.com/rose-pine/neovim', -- Theme
     'https://github.com/j-hui/fidget.nvim', -- Very pretty
     'https://github.com/brianhuster/live-preview.nvim',
     'https://github.com/goropikari/lua-repl.nvim',
     'https://github.com/NStefan002/screenkey.nvim',
     'https://github.com/romgrk/barbar.nvim',
+    'https://github.com/RRethy/base16-nvim',
+    "https://github.com/eero-lehtinen/oklch-color-picker.nvim",
 })
 
 -- Live preview
@@ -72,4 +75,8 @@ require("nvim-treesitter").install{
     'fish'
 }
 
+-- Lua REPL
 require("lua-repl").setup()
+
+-- Color picker
+require("oklch-color-picker").setup({})
